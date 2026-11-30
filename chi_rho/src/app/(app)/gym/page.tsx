@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import React, { useEffect, useState } from 'react';
 import { BarbellProgress, Checklist, Entry, Faq, LogTable, PageTitle, RateList, Sheet, Steps } from '@/components/log';
 
@@ -182,6 +183,9 @@ export default function GymFundingPage() {
           Toledo needs a <em>barbell gym.</em>
         </PageTitle>
         <BarbellProgress raised={totals.raised} members={totals.members} goal={CAMPAIGN_GOAL} />
+        <p style={{ marginTop: 24 }}>
+          <Link className="lg-btn" href="/gym/vision">See the vision</Link>
+        </p>
       </Entry>
 
       <Entry label="Memberships" id="tiers">
