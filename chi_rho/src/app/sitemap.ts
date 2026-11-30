@@ -15,6 +15,7 @@ const PAGES: { path: string; priority: number; changeFrequency: MetadataRoute.Si
   { path: '/coaching/group-classes', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/apply', priority: 0.9, changeFrequency: 'monthly' },
   { path: '/gym', priority: 0.8, changeFrequency: 'weekly' },
+  { path: '/gym/vision', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/book', priority: 0.7, changeFrequency: 'monthly' },
   { path: '/journal', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/philosophy', priority: 0.6, changeFrequency: 'monthly' },
