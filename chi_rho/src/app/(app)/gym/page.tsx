@@ -179,7 +179,7 @@ export default function GymFundingPage() {
   return (
     <main className="lg-wrap">
       <Entry label="Barbell Club" sub="Founding members">
-        <PageTitle lede="Racks, bars, plates and platforms. No machines, no cardio decks. We're raising $65,000 through founding memberships to build Chi-Rho Barbell Club. Founding members get in first and keep the lowest rate this gym will ever have.">
+        <PageTitle lede="Racks, bars, plates and platforms. No machines, and just enough cardio to warm up and condition. We're raising $65,000 through founding memberships to build Chi-Rho Barbell Club. Founding members get in first and keep the lowest rate this gym will ever have.">
           Toledo needs a <em>barbell gym.</em>
         </PageTitle>
         <BarbellProgress raised={totals.raised} members={totals.members} goal={CAMPAIGN_GOAL} />
