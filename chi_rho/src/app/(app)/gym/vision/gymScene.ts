@@ -3,15 +3,14 @@ import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js
 import {
   BAR_LEN, benchStations, cardioAreas, cardioPositions, CENTER_X, DB_RACK_Z_OFFSET, deadliftPlatforms, desks, doors,
   dumbbellAreas, fountains, lockerRows, logAreas, PLATE_R, plateStorage, plateTreeZs, RACK, rackStations, rectPx,
-  STONE_RADII, stonePads, stoneZ, toilets, turfLanes, WALL_H, WALL_HEIGHT, WALL_THICKNESS, walls, X, Z, type Box2,
-  type Side,
+  STONE_RADII, stonePads, stoneZ, toilets, turfLanes, WALL_HEIGHT, WALL_THICKNESS, walls, X, Z, type Box2,
 } from './gymLayout';
 
 type MatKey =
   | 'floorW' | 'floorM' | 'office' | 'officeW' | 'officeM' | 'tile' | 'turf' | 'pad' | 'gray'
   | 'wall' | 'center' | 'part' | 'door' | 'staffDoor'
   | 'rubber' | 'wood' | 'steel' | 'chrome' | 'plate' | 'red' | 'vinyl' | 'chalk' | 'stone' | 'log'
-  | 'locker' | 'cardio' | 'screen' | 'porcelain' | 'ceiling' | 'light' | 'line';
+  | 'locker' | 'cardio' | 'screen' | 'porcelain' | 'line';
 
 function makeMaterials(): Record<MatKey, THREE.Material> {
   const m = (color: number, o: THREE.MeshStandardMaterialParameters = {}) =>
@@ -24,8 +23,7 @@ function makeMaterials(): Record<MatKey, THREE.Material> {
     chrome: m(0xd2d2d2, { roughness: 0.25, metalness: 0.9 }), plate: m(0x0f0f0f, { roughness: 0.6 }), red: m(0xb3202a),
     vinyl: m(0x262626, { roughness: 0.5 }), chalk: m(0xf2f2f2), stone: m(0x9a958c), log: m(0x3a4248),
     locker: m(0x5b6f86, { metalness: 0.3, roughness: 0.5 }), cardio: m(0x333333), screen: m(0x1e5fa3, { emissive: 0x0b2a4a }),
-    porcelain: m(0xf5f5f5, { roughness: 0.3 }), ceiling: m(0x141312, { side: THREE.FrontSide }),
-    light: new THREE.MeshStandardMaterial({ color: 0xffffff, emissive: 0xfff4dc, emissiveIntensity: 1.2 }),
+    porcelain: m(0xf5f5f5, { roughness: 0.3 }),
     line: new THREE.MeshBasicMaterial({ color: 0xf4f1ea }),
   };
 }
@@ -106,15 +104,12 @@ function labelPlane(text: string, w: number, color: string, bg?: string) {
 }
 
 export interface GymScene {
-  /** Meshes the camera should not pass through. */
-  occluders: THREE.Object3D[];
   dispose: () => void;
 }
 
-export function buildGym(scene: THREE.Scene, side: Side, shadows: boolean): GymScene {
+export function buildGym(scene: THREE.Scene, shadows: boolean): GymScene {
   const mats = makeMaterials();
   const b = new Batch();
-  const extras: THREE.Object3D[] = [];
 
   // ── Floors ──
   b.flat('floorW', rectPx(78, 460, 652, 1310), 0);
@@ -148,16 +143,6 @@ export function buildGym(scene: THREE.Scene, side: Side, shadows: boolean): GymS
     if (d.axis === 'z') b.box(key, 1.1, d.h, len, X(d.px), d.h / 2, Z((d.from + d.to) / 2));
     else b.box(key, len, d.h, 1.1, X((d.from + d.to) / 2), d.h / 2, Z(d.px));
   });
-
-  // Ceiling with light strips (only seen from below).
-  const ceil = new THREE.Mesh(new THREE.PlaneGeometry(X(1230) - X(78), Z(1545) - Z(238)), mats.ceiling);
-  ceil.rotation.x = Math.PI / 2;
-  ceil.position.set((X(78) + X(1230)) / 2, WALL_H, (Z(238) + Z(1545)) / 2);
-  extras.push(ceil);
-  for (let x = X(130); x < X(1200); x += 12) {
-    if (Math.abs(x - CENTER_X) < 2) continue;
-    for (let z = Z(300); z < Z(1290); z += 14) b.box('light', 1, 0.15, 7, x, WALL_H - 0.1, z);
-  }
 
   // ── Equipment ──
   const barbell = (x: number, y: number, z: number, plates: number) => {
@@ -279,9 +264,8 @@ export function buildGym(scene: THREE.Scene, side: Side, shadows: boolean): GymS
     b.box('porcelain', 1.6, 2, 0.6, x, 1.8, z + 1.1);
   });
 
-  const meshes = b.build(mats, shadows, ['light', 'line', 'ceiling']);
+  const meshes = b.build(mats, shadows, ['line']);
   Object.values(meshes).forEach((m) => m && scene.add(m));
-  extras.forEach((o) => scene.add(o));
 
   // ── Signage ──
   const labels: THREE.Mesh[] = [];
@@ -302,10 +286,21 @@ export function buildGym(scene: THREE.Scene, side: Side, shadows: boolean): GymS
   turfLanes.forEach((l) =>
     addLabel('77 FT CARRY LANE', 22, 'rgba(244,241,234,0.85)', [(l.minX + l.maxX) / 2, 0.15, Z(890)], [-Math.PI / 2, 0, Math.PI / 2]),
   );
-  const office: Array<[string, number, number]> = side === 'women'
-    ? [["WOMEN'S LOCKERS", 177, 1395], ['SHOWERS', 127, 1495], ['RESTROOM', 225, 1470], ["WOMEN'S LOBBY", 370, 1430], ['COACHING OFFICE', 558, 1440]]
-    : [["MEN'S LOCKERS", 1130, 1395], ['SHOWERS', 1180, 1495], ['RESTROOM', 1080, 1470], ["MEN'S LOBBY", 935, 1430], ['COACHING OFFICE', 746, 1440]];
+  const office: Array<[string, number, number]> = [
+    ["WOMEN'S LOCKERS", 177, 1395], ['SHOWERS', 127, 1495], ['RESTROOM', 225, 1470], ["WOMEN'S LOBBY", 370, 1430], ['OFFICE', 558, 1440],
+    ["MEN'S LOCKERS", 1130, 1395], ['SHOWERS', 1180, 1495], ['RESTROOM', 1080, 1470], ["MEN'S LOBBY", 935, 1430], ['OFFICE', 746, 1440],
+  ];
   office.forEach(([t, px, py]) => addLabel(t, 12, 'rgba(20,18,14,0.75)', [X(px), 0.14, Z(py)], [-Math.PI / 2, 0, 0]));
+
+  const sprites: THREE.Sprite[] = [];
+  ([["WOMEN'S SIDE", X(365)], ["MEN'S SIDE", X(940)]] as const).forEach(([text, x]) => {
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: textTexture(text, '#0B0A08', 'rgba(234,179,8,0.95)'), depthTest: false }));
+    sp.scale.set(26, 6.5, 1);
+    sp.position.set(x, 24, Z(760));
+    sp.renderOrder = 10;
+    scene.add(sp);
+    sprites.push(sp);
+  });
 
   // Lighting
   const hemi = new THREE.HemisphereLight(0xfff8ec, 0x3a3530, 1.15);
@@ -321,13 +316,13 @@ export function buildGym(scene: THREE.Scene, side: Side, shadows: boolean): GymS
   }
   scene.add(key, key.target);
 
-  const occluders = [meshes.wall, meshes.center, meshes.part, meshes.door, meshes.staffDoor].filter(Boolean) as THREE.Mesh[];
-
   return {
-    occluders,
     dispose: () => {
+      sprites.forEach((sp) => {
+        sp.material.map?.dispose();
+        sp.material.dispose();
+      });
       Object.values(meshes).forEach((m) => m?.geometry.dispose());
-      ceil.geometry.dispose();
       labels.forEach((l) => {
         l.geometry.dispose();
         const mm = l.material as THREE.MeshBasicMaterial;
@@ -335,86 +330,6 @@ export function buildGym(scene: THREE.Scene, side: Side, shadows: boolean): GymS
         mm.dispose();
       });
       Object.values(mats).forEach((m) => m.dispose());
-    },
-  };
-}
-
-// ─── Player character ─────────────────────────────────────────────────────────
-export interface Character {
-  group: THREE.Group;
-  legs: [THREE.Object3D, THREE.Object3D];
-  arms: [THREE.Object3D, THREE.Object3D];
-  dispose: () => void;
-}
-
-export function makeCharacter(side: Side): Character {
-  const group = new THREE.Group();
-  const mats: THREE.Material[] = [];
-  const geos: THREE.BufferGeometry[] = [];
-  const m = (c: number) => {
-    const mm = new THREE.MeshStandardMaterial({ color: c, roughness: 0.8 });
-    mats.push(mm);
-    return mm;
-  };
-  const skin = m(0xc68e65);
-  const shirt = m(0x15130f);
-  const shorts = m(0x3a3a3a);
-  const shoe = m(0xf4f1ea);
-  const hair = m(side === 'women' ? 0x3b2416 : 0x1c1410);
-  const brass = m(0xeab308);
-
-  const mesh = (g: THREE.BufferGeometry, mat: THREE.Material, x: number, y: number, z: number, parent: THREE.Object3D = group) => {
-    geos.push(g);
-    const o = new THREE.Mesh(g, mat);
-    o.position.set(x, y, z);
-    o.castShadow = true;
-    parent.add(o);
-    return o;
-  };
-
-  const shoulderW = side === 'men' ? 1.7 : 1.4;
-  const hipW = side === 'men' ? 1.25 : 1.3;
-
-  const leg = (sx: number) => {
-    const pivot = new THREE.Group();
-    pivot.position.set(sx * hipW * 0.25, 2.9, 0);
-    group.add(pivot);
-    mesh(new THREE.BoxGeometry(0.5, 1.2, 0.55), shorts, 0, -0.55, 0, pivot);
-    mesh(new THREE.BoxGeometry(0.42, 1.6, 0.45), skin, 0, -1.95, 0, pivot);
-    mesh(new THREE.BoxGeometry(0.48, 0.3, 0.8), shoe, 0, -2.75, 0.12, pivot);
-    return pivot;
-  };
-  const arm = (sx: number) => {
-    const pivot = new THREE.Group();
-    pivot.position.set(sx * (shoulderW / 2 + 0.2), 4.75, 0);
-    group.add(pivot);
-    mesh(new THREE.BoxGeometry(0.42, 0.8, 0.45), shirt, 0, -0.3, 0, pivot);
-    mesh(new THREE.BoxGeometry(0.34, 1.5, 0.36), skin, 0, -1.4, 0, pivot);
-    return pivot;
-  };
-
-  const legs: [THREE.Object3D, THREE.Object3D] = [leg(-1), leg(1)];
-  const arms: [THREE.Object3D, THREE.Object3D] = [arm(-1), arm(1)];
-  mesh(new THREE.BoxGeometry(shoulderW, 2.0, 0.85), shirt, 0, 3.9, 0);
-  mesh(new THREE.BoxGeometry(0.5, 0.5, 0.05), brass, 0, 4.3, 0.44); // chest logo patch
-  mesh(new THREE.BoxGeometry(hipW, 0.4, 0.8), shorts, 0, 2.85, 0);
-  mesh(new THREE.CylinderGeometry(0.2, 0.22, 0.3, 12), skin, 0, 5.05, 0);
-  mesh(new THREE.SphereGeometry(0.46, 20, 16), skin, 0, 5.55, 0);
-  const cap = mesh(new THREE.SphereGeometry(0.49, 20, 12, 0, Math.PI * 2, 0, Math.PI / 2), hair, 0, 5.6, -0.03);
-  cap.scale.set(1, side === 'men' ? 0.55 : 0.8, 1);
-  if (side === 'women') {
-    mesh(new THREE.SphereGeometry(0.22, 12, 10), hair, 0, 5.7, -0.5);
-    const tail = mesh(new THREE.CylinderGeometry(0.16, 0.06, 1.1, 10), hair, 0, 5.15, -0.62);
-    tail.rotation.x = 0.25;
-  }
-
-  return {
-    group,
-    legs,
-    arms,
-    dispose: () => {
-      geos.forEach((g) => g.dispose());
-      mats.forEach((mm) => mm.dispose());
     },
   };
 }
