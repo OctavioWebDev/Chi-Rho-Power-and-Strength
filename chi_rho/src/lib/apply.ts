@@ -124,10 +124,29 @@ export function validateApply(f: ApplyForm): string[] {
 
 const or = (v: string, fallback: string) => v.trim() || fallback;
 
-// Same keys and fallbacks the old /contact page sent.
+// What the person wrote, for the auto-reply's "Message:" line: their biggest challenge,
+// plus anything they added at the end.
+export function applyMessage(f: ApplyForm): string {
+  const challenge = f.biggestChallenge.trim();
+  const extra = f.additionalInfo.trim();
+  return extra ? `${challenge}\n\n${extra}` : challenge;
+}
+
+// Same keys and fallbacks the old /contact page sent, plus the names the auto-reply
+// template ("We've received your message") reads. That template greets {{name}} and
+// shows {{message}}, which the form never sent, so every confirmation went out as
+// "Hello ," with an empty message. The aliases cover the usual EmailJS spellings.
 export function buildApplyParams(f: ApplyForm): Record<string, string> {
+  const fullName = f.fullName.trim();
+  const message = applyMessage(f);
   return {
-    full_name: f.fullName.trim(),
+    name: fullName,
+    from_name: fullName,
+    user_name: fullName,
+    message,
+    user_message: message,
+    reply_to: f.email.trim(),
+    full_name: fullName,
     email: f.email.trim(),
     phone: or(f.phone, 'Not provided'),
     location: f.location.trim(),

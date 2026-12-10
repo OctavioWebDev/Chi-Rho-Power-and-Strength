@@ -8,6 +8,9 @@ const TEMPLATE_KEYS = [
   'timeline', 'start_date', 'heard_about', 'read_book', 'additional_info',
 ];
 
+// Aliases the auto-reply template reads ({{name}}, {{message}} and their usual spellings).
+const AUTO_REPLY_KEYS = ['name', 'from_name', 'user_name', 'message', 'user_message', 'reply_to'];
+
 const full: ApplyForm = {
   fullName: 'Joe Lifter', email: 'joe@x.com', phone: '', location: 'Toledo, OH', age: '',
   service: 'elite', trainingExperience: 'intermediate', currentFrequency: '3', equipmentAccess: 'full-gym',
@@ -42,7 +45,17 @@ describe('validateApply', () => {
 });
 
 describe('buildApplyParams', () => {
-  it('sends exactly the template keys', () => expect(Object.keys(buildApplyParams(full)).sort()).toEqual([...TEMPLATE_KEYS].sort()));
+  it('sends exactly the template keys plus the auto-reply aliases', () =>
+    expect(Object.keys(buildApplyParams(full)).sort()).toEqual([...TEMPLATE_KEYS, ...AUTO_REPLY_KEYS].sort()));
+  it('fills the auto-reply greeting and message', () => {
+    const p = buildApplyParams(full);
+    expect(p.name).toBe('Joe Lifter');
+    expect(p.from_name).toBe('Joe Lifter');
+    expect(p.message).toBe('Stuck on squat');
+    expect(p.reply_to).toBe('joe@x.com');
+  });
+  it('the message adds the extra notes when there are any', () =>
+    expect(buildApplyParams({ ...full, additionalInfo: ' Bad knee ' }).message).toBe('Stuck on squat\n\nBad knee'));
   it('sends the same raw values the old form did', () => {
     const p = buildApplyParams(full);
     expect(p.full_name).toBe('Joe Lifter');
