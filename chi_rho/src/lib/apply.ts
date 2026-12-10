@@ -8,7 +8,6 @@ export const SERVICES = [
   { value: 'strength-coaching', label: 'Strength Coaching ($250/month)' },
   { value: 'elite', label: 'Elite Performance Coaching ($500/month)' },
   { value: 'inperson', label: 'In-Person Coaching ($1,150/month)' },
-  { value: 'group-class', label: 'Group Classes ($300/month)' },
   { value: 'consultation-program', label: 'Program Design Consultation ($100 one-time)' },
   { value: 'technique-audit', label: 'Technique Audit ($97 one-time)' },
   { value: 'discovery-call', label: 'Free Discovery Call (just exploring options)' },

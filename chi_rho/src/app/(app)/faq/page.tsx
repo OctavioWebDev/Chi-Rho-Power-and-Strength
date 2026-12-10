@@ -56,7 +56,7 @@ const GROUPS: FaqGroup[] = [
     heading: 'Special situations',
     items: [
       { q: 'I have an old injury.', a: "I'm not a physical therapist. If a doctor has cleared you to train, I'll program around it. If not, get cleared first. I won't program through pain. That's how small problems become big ones." },
-      { q: "I'm over 40, 50 or 60. Is this okay?", a: 'Training age matters more than your age. Recovery may take longer, so we adjust volume and frequency. The rule doesn\'t change: add weight over time. Over 50 and in Toledo? Look at the group classes.' },
+      { q: "I'm over 40, 50 or 60. Is this okay?", a: 'Training age matters more than your age. Recovery may take longer, so we adjust volume and frequency. The rule doesn\'t change: add weight over time.' },
       { q: 'I work nights or odd hours.', a: "Good. So do I. Train when you can train consistently. We'll build around your schedule." },
       { q: 'I want to compete in powerlifting.', a: "First meet or working toward competitive numbers? I can help. Chasing a 2,000-pound total? You may want someone who only coaches elite powerlifters." },
     ],

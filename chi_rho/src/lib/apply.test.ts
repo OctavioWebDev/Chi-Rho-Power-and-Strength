@@ -23,10 +23,10 @@ describe('serviceFromParam', () => {
   it('old links preselect', () => {
     expect(serviceFromParam('strength-coaching')).toBe('strength-coaching');
     expect(serviceFromParam('discovery-call')).toBe('discovery-call');
-    expect(serviceFromParam('group-class')).toBe('group-class');
   });
   it('unknown, retired or missing is empty', () => {
     expect(serviceFromParam('comp-prep')).toBe('');
+    expect(serviceFromParam('group-class')).toBe('');
     expect(serviceFromParam('foo')).toBe('');
     expect(serviceFromParam(null)).toBe('');
   });

@@ -9,6 +9,11 @@ const nextConfig = {
     domains: ['js.stripe.com'],
   },
   
+  // Group classes are paused (Dec 2026). Old links go to the coaching page.
+  async redirects() {
+    return [{ source: '/coaching/group-classes', destination: '/coaching', permanent: false }];
+  },
+
   async headers() {
     return [
       {

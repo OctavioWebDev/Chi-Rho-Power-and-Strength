@@ -132,7 +132,6 @@ export default function Home() {
             { name: 'Online · Strength', price: '$250', unit: '/ mo', tag: 'Anywhere', description: 'Your program, check-ins and messages in the Chi-Rho Lifts app. Form checks up to 3 a week.' },
             { name: 'Online · Elite', price: '$500', unit: '/ mo', tag: '5 spots', description: 'For competitive lifters. Video calls, unlimited form checks, meet prep and attempt selection.' },
             { name: 'In-person', price: '$1,150', unit: '/ mo', tag: 'Toledo', description: 'Three coached sessions a week, 47 weeks a year.' },
-            { name: 'Group classes, men 50+', price: '$300', unit: '/ mo', tag: 'Toledo', description: 'Five lifters max. Same program, coached together.' },
           ]}
         />
         <p style={{ marginTop: 22 }}>
