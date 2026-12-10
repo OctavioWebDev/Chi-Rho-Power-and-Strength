@@ -192,7 +192,7 @@ export default function GymFundingPage() {
         <h2 className="lg-h2">Pick your founding membership</h2>
         <p className="lg-lede lg-muted">
           Founding rates: $25 a month or $300 a year, locked for life. After the campaign it&apos;s $35 a month. Every
-          membership, coaching plan and class includes the Chi-Rho Lifts app.
+          membership and coaching plan includes the Chi-Rho Lifts app.
         </p>
         {error ? <p className="lg-error" role="alert">{error}</p> : null}
         <RateList
@@ -257,7 +257,7 @@ export default function GymFundingPage() {
                 { q: "What if the campaign doesn't hit $65K?", a: "I'll contact founding members directly. Either a full refund or, if we're close, we talk about how to close the gap. No games." },
                 { q: 'Where will the gym be?', a: 'Toledo, Ohio. The exact location is in negotiation. Founding members hear first.' },
                 { q: "I'm a beginner. Is this gym for me?", a: 'Yes. It\'s built for people who want to get strong, beginners included. Coaches on the floor.' },
-                { q: "What's the Chi-Rho Lifts app?", a: "The training app built for this gym. Log every set, track progress and nutrition, and run the program your coach builds. It's included with every membership, coaching plan and class." },
+                { q: "What's the Chi-Rho Lifts app?", a: "The training app built for this gym. Log every set, track progress and nutrition, and run the program your coach builds. It's included with every membership and coaching plan." },
                 { q: 'Is my founding rate really locked forever?', a: "Yes, as long as your membership stays active. Cancel and rejoin later and you pay the standard rate." },
                 { q: 'Can I get a refund if it falls through?', a: "If the gym doesn't open within 18 months, founding members get full refunds. The one-time tiers (Community Supporter, Supporter Plus) are contributions and aren't refundable." },
               ],

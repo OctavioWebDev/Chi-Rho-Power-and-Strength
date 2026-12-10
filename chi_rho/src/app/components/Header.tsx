@@ -7,7 +7,6 @@ import { Seal } from '@/components/log';
 
 const NAV = [
   { href: '/coaching', label: 'Coaching' },
-  { href: '/coaching/group-classes', label: 'Classes' },
   { href: '/gym', label: 'Barbell Club' },
   { href: '/book', label: 'Book & Journal' },
   { href: '/philosophy', label: 'Philosophy' },

@@ -13,8 +13,6 @@ export default function Footer() {
           <p>
             <Link href="/coaching">Online &amp; in-person</Link>
             <br />
-            <Link href="/coaching/group-classes">Group classes 50+</Link>
-            <br />
             <Link href="/apply">Apply</Link>
           </p>
         </div>
