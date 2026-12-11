@@ -18,12 +18,12 @@ const nextConfig = {
             key: 'Content-Security-Policy',
             value: [
               "default-src 'self'",
-              "script-src 'self' 'unsafe-eval' 'unsafe-inline' https://js.stripe.com",
+              "script-src 'self' 'unsafe-eval' 'unsafe-inline' https://js.stripe.com https://www.google.com https://www.gstatic.com",
               "style-src 'self' 'unsafe-inline' https://js.stripe.com https://fonts.googleapis.com",
               "img-src 'self' data: https://*.stripe.com",
               "font-src 'self' https://fonts.gstatic.com",
-              "connect-src 'self' https://api.stripe.com",
-              "frame-src 'self' https://js.stripe.com https://hooks.stripe.com"
+              "connect-src 'self' https://api.stripe.com https://api.emailjs.com https://www.google.com",
+              "frame-src 'self' https://js.stripe.com https://hooks.stripe.com https://www.google.com https://recaptcha.google.com"
             ].join('; ')
           }
         ]

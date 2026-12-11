@@ -209,6 +209,7 @@ h1, h2, h3 { font-family: var(--font-display), 'Arial Narrow', sans-serif; text-
 .lg-opts input { width: 18px; height: 18px; accent-color: #1A1712; margin: 0; }
 .lg-errors { margin: 22px 0 0; padding: 0; list-style: none; font-family: var(--font-display), sans-serif; font-weight: 700; font-size: 18px; color: #9B1C1C; }
 .lg-errors-inline { font-weight: 600; color: #9B1C1C; }
+.lg-captcha { margin-top: 24px; min-height: 78px; }
 .lg-form-actions { margin-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; }
 .lg-sent { margin-top: 24px; font-family: var(--font-display), sans-serif; font-weight: 700; font-size: 22px; text-transform: uppercase; }
 @media (max-width: 680px) { .lg-form-grid, .lg-lifts { grid-template-columns: minmax(0, 1fr); } }
