@@ -7,7 +7,7 @@ const article: ScheduledArticle = {
   excerpt: "Muscle confusion is a myth. Your muscles need progressive overload. Why constant program changes stall beginners, and how much variety helps.",
   category: "training",
   author: "Octavio Sanchez",
-  publishAt: "2026-12-19T06:00:00-05:00",
+  publishAt: "2026-12-18T06:00:00-05:00",
   body: `<div style="position:relative;width:100%;max-width:360px;aspect-ratio:9/16;margin:0 auto 1.5rem"><iframe src="https://www.youtube-nocookie.com/embed/CFscRhPXOMw" title="Lie 1: Your muscles need to be confused" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 "You need to constantly change your program. Your muscles need to be confused."
