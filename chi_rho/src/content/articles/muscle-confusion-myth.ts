@@ -66,7 +66,7 @@ If you want variety for enjoyment, put it in the extras, not in the lifts you us
 * You can't tell me what you squatted three months ago.
 * You've started more programs this year than you've finished.
 * You change your plan whenever a workout stops feeling new.
-* Your garage or closet holds equipment you haven't used.
+* You've bought gear for a new routine and dropped the routine within a month.
 
 If that's you, there's no shame in it. The industry designed that trap on purpose. The way out is simple: pick a plan, keep it, write down your numbers, and judge it by the bar.
 
