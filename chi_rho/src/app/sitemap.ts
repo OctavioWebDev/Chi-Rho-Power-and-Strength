@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next'
 
-import { blogPosts, postDate } from '@/lib/blog-posts'
+import { publishedArticles } from '@/lib/articles'
 import { templates } from './templates/templates'
 
 const URL = 'https://www.chirhostrength.com'
@@ -25,9 +25,13 @@ const PAGES: { path: string; priority: number; changeFrequency: MetadataRoute.Si
   { path: '/quiz', priority: 0.5, changeFrequency: 'monthly' },
 ]
 
+// Rebuilt at most every 5 minutes, so a queued article joins the sitemap soon after it goes live.
+export const revalidate = 300
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const posts = Object.values(blogPosts)
-  const newest = posts.map((p) => postDate(p.date)).filter((d): d is Date => !!d).sort((a, b) => b.getTime() - a.getTime())[0]
+  // Only articles whose time has come; queued ones stay out until then. Newest first.
+  const posts = publishedArticles()
+  const newest = posts[0]?.publishAt
   return [
     ...PAGES.map((p) => ({
       url: `${URL}${p.path}`,
@@ -37,9 +41,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: p.priority,
     })),
     ...Object.keys(templates).map((id) => ({ url: `${URL}/templates/${id}`, changeFrequency: 'monthly' as const, priority: 0.6 })),
-    ...posts.map((p) => {
-      const d = postDate(p.date)
-      return { url: `${URL}/blog/${p.slug}`, ...(d ? { lastModified: d } : {}), changeFrequency: 'monthly' as const, priority: 0.6 }
-    }),
+    ...posts.map((p) => ({ url: `${URL}/blog/${p.slug}`, lastModified: p.publishAt, changeFrequency: 'monthly' as const, priority: 0.6 })),
   ]
 }
