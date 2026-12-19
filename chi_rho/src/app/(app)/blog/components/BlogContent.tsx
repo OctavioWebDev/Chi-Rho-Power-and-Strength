@@ -1,65 +1,23 @@
-'use client'
 import React from 'react'
 import Link from 'next/link'
-import { useSearchParams } from 'next/navigation'
 import { Entry, PageTitle } from '@/components/log'
+import type { Article } from '@/lib/articles'
 
-export default function BlogContent() {
-  const searchParams = useSearchParams()
-  const selectedCategory = searchParams.get('category')
+const categories: Record<string, string> = {
+  training: 'Training fundamentals',
+  technique: 'Technique & form',
+  programming: 'Programming',
+  mindset: 'Mindset',
+  nutrition: 'Nutrition & recovery',
+}
 
-  const allPosts = [
-    {
-      slug: 'progressive-overload-explained',
-      title: 'Progressive Overload: The Only Principle That Matters',
-      excerpt: 'Understanding the single most important concept for building strength. Everything else is just details.',
-      category: 'training',
-      date: 'January 6, 2026',
-      readTime: '8 min read'
-    },
-    {
-      slug: 'stop-program-hopping',
-      title: 'Stop Program Hopping',
-      excerpt: 'Why switching programs every 6 weeks is killing your progress.',
-      category: 'training',
-      date: 'January 5, 2026',
-      readTime: '6 min read'
-    },
-    {
-      slug: 'beginner-mistakes',
-      title: '5 Mistakes Every Beginner Makes',
-      excerpt: 'Learn from my failures so you don\'t waste years like I did.',
-      category: 'training',
-      date: 'January 4, 2026',
-      readTime: '7 min read'
-    },
-    {
-      slug: 'squat-form-basics',
-      title: 'Squat Form: The Basics',
-      excerpt: 'Master the most important lift with these fundamental cues.',
-      category: 'technique',
-      date: 'January 3, 2026',
-      readTime: '10 min read'
-    },
-    {
-      slug: 'training-consistency',
-      title: 'Consistency > Perfection',
-      excerpt: 'Why showing up beats optimization every single time.',
-      category: 'mindset',
-      date: 'January 2, 2026',
-      readTime: '5 min read'
-    }
-  ]
+const categoryLabel = (key: string) => categories[key] ?? key.charAt(0).toUpperCase() + key.slice(1)
 
-  const categories: Record<string, string> = {
-    training: 'Training fundamentals',
-    technique: 'Technique & form',
-    programming: 'Programming',
-    mindset: 'Mindset',
-    nutrition: 'Nutrition & recovery',
-  }
+// The Articles list. Rendered on the server, so the list is in the page's HTML for search engines.
+export default function BlogContent({ posts: allPosts, category }: { posts: Article[]; category?: string }) {
+  const selectedCategory = category?.toLowerCase()
   const posts = selectedCategory ? allPosts.filter((p) => p.category === selectedCategory) : allPosts
-  const label = selectedCategory ? categories[selectedCategory] ?? 'Articles' : null
+  const label = selectedCategory ? categoryLabel(selectedCategory) : null
 
   return (
     <Entry label="Articles" sub={label ?? undefined}>
@@ -75,7 +33,7 @@ export default function BlogContent() {
         <ul className="lg-articles">
           {posts.map((p) => (
             <li key={p.slug}>
-              <time>{p.date}</time>
+              <time dateTime={p.publishAt.toISOString()}>{p.date}</time>
               <div>
                 <Link href={`/blog/${p.slug}`}>{p.title}</Link>
                 <p>{p.excerpt}</p>

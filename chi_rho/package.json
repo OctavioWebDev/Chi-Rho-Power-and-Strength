@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "test": "vitest run"
+    "test": "vitest run",
+    "queue-article": "node scripts/queue-article.mjs"
   },
   "engines": {
     "node": "24.x"
