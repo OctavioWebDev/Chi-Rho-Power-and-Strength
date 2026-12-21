@@ -2,5 +2,6 @@
 import type { ScheduledArticle } from '@/lib/article-types';
 import a0 from './muscle-confusion-myth';
 import a1 from './how-many-days-a-week-should-a-beginner-lift';
+import a2 from './cardio-vs-weights-for-weight-loss';
 
-export const scheduledArticles: ScheduledArticle[] = [a0, a1];
+export const scheduledArticles: ScheduledArticle[] = [a0, a1, a2];
