@@ -4,5 +4,6 @@ import a0 from './muscle-confusion-myth';
 import a1 from './how-many-days-a-week-should-a-beginner-lift';
 import a2 from './cardio-vs-weights-for-weight-loss';
 import a3 from './do-you-need-to-be-sore-to-build-muscle';
+import a4 from './do-you-need-supplements-to-build-muscle';
 
-export const scheduledArticles: ScheduledArticle[] = [a0, a1, a2, a3];
+export const scheduledArticles: ScheduledArticle[] = [a0, a1, a2, a3, a4];
