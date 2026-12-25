@@ -57,7 +57,7 @@ Here's what a minimal, effective week looks like:
 * **Wednesday:** Squat, overhead press, deadlift
 * **Friday:** Squat, bench press, and rows or chin-ups
 
-Next week, flip it: Monday and Friday get the overhead press and deadlift day, and Wednesday gets the bench day. Each session takes about 45 minutes. Add a little weight when you finish all your sets and reps. That's it.
+Next week, flip it: Monday and Friday get the overhead press and deadlift day, and Wednesday gets the bench day. Each session takes about 45 minutes. Add a little weight when you finish all your sets and reps. My app, [Chi-Rho Lifts](https://chirholifts.com/), logs each session so you always know what you lifted last time. That's it.
 
 If three days isn't possible right now, two days still works. Do the same lifts across two sessions and keep adding weight. Two days done consistently will beat five days started and abandoned.
 

@@ -54,7 +54,7 @@ The point is to use cardio on purpose:
 
 Most men who come to me already know cardio exists. What they're missing is strength. Lifting is the habit most men skip, and it's the one that keeps you capable as you age. Cardio is easy to add later. Strength takes longer to build, so start it now.
 
-Lifting also makes the scale less important. As you get stronger, you might lose fat and gain muscle at the same time, so the scale may not show much change. The barbell will.
+Lifting also makes the scale less important. As you get stronger, you might lose fat and gain muscle at the same time, so the scale may not show much change. The barbell will. Keep a log, on paper or in my app, [Chi-Rho Lifts](https://chirholifts.com/), and you'll see it in black and white.
 
 ## A simple week for fat loss
 

@@ -60,7 +60,7 @@ You don't need the next fad. You need to do the same thing consistently over tim
 * **Two or three sessions a week.** Enough to make progress, and few enough that you'll still be doing it in a year.
 * **A little more over time.** Add weight to the bar when you complete your sets and reps.
 * **Real food and real sleep.** Enough protein, enough rest. Not perfect, just consistent.
-* **Patience.** Measure progress in months and years, not days.
+* **Patience.** Measure progress in months and years, not days. A [training log](https://chirholifts.com/) makes that easy to see.
 
 It's boring. That's the point. Boring is what keeps working after the excitement wears off. A man who keeps a simple plan for a year will be stronger than a man who tries twelve exciting plans for a month each.
 
