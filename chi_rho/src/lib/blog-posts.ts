@@ -1,5 +1,5 @@
-// The blog's posts: the article pages (app/(app)/blog/[slug]) and the sitemap read them.
-// This would eventually come from a database or CMS
+// The site's original posts. New articles are queued with scripts/queue-article.mjs into
+// src/content/articles; lib/articles.ts merges both and hides any whose publish time hasn't come.
 export const blogPosts: Record<string, {
     slug: string
     title: string
