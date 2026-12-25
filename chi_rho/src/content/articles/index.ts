@@ -6,5 +6,6 @@ import a2 from './cardio-vs-weights-for-weight-loss';
 import a3 from './do-you-need-to-be-sore-to-build-muscle';
 import a4 from './do-you-need-supplements-to-build-muscle';
 import a5 from './fitness-industry-lies';
+import a6 from './how-much-should-a-man-squat';
 
-export const scheduledArticles: ScheduledArticle[] = [a0, a1, a2, a3, a4, a5];
+export const scheduledArticles: ScheduledArticle[] = [a0, a1, a2, a3, a4, a5, a6];
