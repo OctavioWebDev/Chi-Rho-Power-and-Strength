@@ -40,7 +40,7 @@ The staple of your training should be one question: is the weight on the bar goi
 
 That question only works if you keep doing the same lifts. Too much variation makes it hard to tell whether you're succeeding. If you squat on Monday, do lunges on Wednesday and hit some new circuit on Friday, then do something different again next week, you have no way to know if you've gotten stronger. If the weight hasn't gone up on the bar, you don't really know.
 
-When you keep the main lifts the same, your log tells the truth. Three months ago you squatted 135 for five. Today you squat 205 for five. That's progress you can see, and it didn't take a single new exercise.
+When you keep the main lifts the same, your log tells the truth. I built my app, [Chi-Rho Lifts](https://chirholifts.com/), to keep that log for you. Three months ago you squatted 135 for five. Today you squat 205 for five. That's progress you can see, and it didn't take a single new exercise.
 
 ## Why constant change feels good but works poorly
 
@@ -68,7 +68,7 @@ If you want variety for enjoyment, put it in the extras, not in the lifts you us
 * You change your plan whenever a workout stops feeling new.
 * You've bought gear for a new routine and dropped the routine within a month.
 
-If that's you, there's no shame in it. The industry designed that trap on purpose. The way out is simple: pick a plan, keep it, write down your numbers, and judge it by the bar.
+If that's you, there's no shame in it. The industry designed that trap on purpose. The way out is simple: pick a plan, keep it, [write down your numbers](https://chirholifts.com/), and judge it by the bar.
 
 ## The practical takeaway
 

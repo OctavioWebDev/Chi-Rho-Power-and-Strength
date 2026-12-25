@@ -66,7 +66,7 @@ I'll be honest about that last one. Take that money and get coaching. That'll be
 
 Just be consistent with your training and consistent with your eating. That's the whole secret. No powder can replace showing up three days a week for a year and eating enough protein to recover. When those two things are in place, a few good supplements can add a little. When they're not, supplements are just expensive distractions.
 
-The strongest men I know didn't get that way from a stack of powders. They got that way from years of showing up. When you see a lifter you admire, the supplement he takes isn't the reason. The training log he's kept for five years is.
+The strongest men I know didn't get that way from a stack of powders. They got that way from years of showing up. When you see a lifter you admire, the supplement he takes isn't the reason. The [training log](https://chirholifts.com/) he's kept for five years is.
 
 Isaiah asks a question that fits here: "Why do you spend money for what is not bread, And your wages for what does not satisfy?" (Isaiah 55:2, NASB). The prophet is talking about spiritual hunger, not protein powder. But the question is a good one for your wallet too: are you spending on what actually feeds you?
 

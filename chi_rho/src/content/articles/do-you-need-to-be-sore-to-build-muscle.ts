@@ -50,7 +50,7 @@ On days you don't feel like you've done anything, or you feel like you didn't do
 
 If yes, then good. You've made progress. That's what matters. It's not about whether you got sore.
 
-Write those numbers down every session. Over weeks and months, your log will show a clear upward trend. That's better proof than any ache in your legs.
+Write those numbers down every session, in a notebook or in my app, [Chi-Rho Lifts](https://chirholifts.com/). Over weeks and months, your log will show a clear upward trend. That's better proof than any ache in your legs.
 
 ## When constant soreness is a warning
 
