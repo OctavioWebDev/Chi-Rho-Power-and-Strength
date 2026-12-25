@@ -1,13 +1,27 @@
 'use client';
 
 import emailjs from '@emailjs/browser';
+import Script from 'next/script';
 import { useSearchParams } from 'next/navigation';
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { Sheet } from '@/components/log';
 import {
   EMPTY_FORM, OPTIONS, SERVICES, buildApplyParams, serviceFromParam, validateApply,
   type ApplyForm as Form, type ChoiceField,
 } from '@/lib/apply';
+
+// Google reCAPTCHA v2 checkbox. EmailJS checks the token itself once reCAPTCHA is turned on
+// in template_jmuzz7g's settings, so bots that call EmailJS directly are blocked too.
+// With no site key set, the box is left out and the form sends as before.
+const RECAPTCHA_SITE_KEY = process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY || '';
+
+type Grecaptcha = {
+  render: (el: HTMLElement, opts: { sitekey: string; callback?: (t: string) => void; 'expired-callback'?: () => void }) => number;
+  reset: (id?: number) => void;
+};
+declare global {
+  interface Window { grecaptcha?: Grecaptcha; onChiRhoRecaptchaLoad?: () => void }
+}
 
 type Text = { key: keyof Form; label: string; required?: boolean; hint?: string; type?: string; auto?: string; half?: boolean; long?: boolean; placeholder?: string };
 
@@ -16,6 +30,30 @@ export default function ApplyForm() {
   const [form, setForm] = useState<Form>(EMPTY_FORM);
   const [errors, setErrors] = useState<string[]>([]);
   const [state, setState] = useState<'idle' | 'sending' | 'sent' | 'failed'>('idle');
+  const [captchaToken, setCaptchaToken] = useState('');
+  const captchaEl = useRef<HTMLDivElement>(null);
+  const captchaId = useRef<number | null>(null);
+
+  const renderCaptcha = useCallback(() => {
+    if (!RECAPTCHA_SITE_KEY || !captchaEl.current || captchaId.current !== null || !window.grecaptcha?.render) return;
+    captchaId.current = window.grecaptcha.render(captchaEl.current, {
+      sitekey: RECAPTCHA_SITE_KEY,
+      callback: (t) => setCaptchaToken(t),
+      'expired-callback': () => setCaptchaToken(''),
+    });
+  }, []);
+
+  // The script may already be loaded when this page is opened a second time.
+  useEffect(() => {
+    if (!RECAPTCHA_SITE_KEY) return;
+    window.onChiRhoRecaptchaLoad = renderCaptcha;
+    renderCaptcha();
+  }, [renderCaptcha]);
+
+  const resetCaptcha = () => {
+    setCaptchaToken('');
+    if (captchaId.current !== null) window.grecaptcha?.reset(captchaId.current);
+  };
 
   useEffect(() => {
     const s = serviceFromParam(params.get('service'));
@@ -28,6 +66,7 @@ export default function ApplyForm() {
   async function onSubmit(e: React.FormEvent) {
     e.preventDefault();
     const errs = validateApply(form);
+    if (RECAPTCHA_SITE_KEY && !captchaToken) errs.push('Tick the "I\'m not a robot" box.');
     setErrors(errs);
     if (errs.length) return;
     setState('sending');
@@ -35,13 +74,16 @@ export default function ApplyForm() {
       await emailjs.send(
         process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID || '',
         'template_jmuzz7g',
-        buildApplyParams(form),
+        RECAPTCHA_SITE_KEY ? { ...buildApplyParams(form), 'g-recaptcha-response': captchaToken } : buildApplyParams(form),
         process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY || ''
       );
       setState('sent');
       setForm(EMPTY_FORM);
     } catch {
       setState('failed');
+    } finally {
+      // A token works once, so a retry needs a fresh tick.
+      resetCaptcha();
     }
   }
 
@@ -136,6 +178,16 @@ export default function ApplyForm() {
         <div className="lg-form-grid">
           {text({ key: 'additionalInfo', label: 'Is there anything else I should know?', hint: 'Optional', long: true })}
         </div>
+
+        {RECAPTCHA_SITE_KEY ? (
+          <>
+            <Script
+              src="https://www.google.com/recaptcha/api.js?onload=onChiRhoRecaptchaLoad&render=explicit"
+              strategy="afterInteractive"
+            />
+            <div className="lg-captcha" ref={captchaEl} />
+          </>
+        ) : null}
 
         {errors.length ? (
           <ul className="lg-errors" role="alert">
