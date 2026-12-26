@@ -1,33 +1,13 @@
-// Replace with your actual Google Analytics 4 Measurement ID
-// You can find this in your Google Analytics dashboard under Admin > Data Streams > [Your Web Stream] > Measurement ID
-export const GA_MEASUREMENT_ID = 'G-XXXXXXXXXX'; // Replace with your GA4 Measurement ID
+import { sendGAEvent } from '@next/third-parties/google';
 
-// Pageview tracking
-export const pageview = (url: string) => {
-  if (typeof window !== 'undefined' && (window as any).gtag) {
-    (window as any).gtag('config', GA_MEASUREMENT_ID, {
-      page_path: url,
-    });
-  }
-};
+// Google Analytics 4 Measurement ID (looks like G-XXXXXXXXXX).
+// Find it in Google Analytics under Admin > Data streams > your web stream.
+// Set it in Vercel as NEXT_PUBLIC_GA_MEASUREMENT_ID. With no ID set, nothing is loaded or sent.
+export const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || '';
 
-// Event tracking
-export const event = ({
-  action,
-  category,
-  label,
-  value,
-}: {
-  action: string;
-  category: string;
-  label: string;
-  value?: number;
-}) => {
-  if (typeof window !== 'undefined' && (window as any).gtag) {
-    (window as any).gtag('event', action, {
-      event_category: category,
-      event_label: label,
-      value: value,
-    });
-  }
-};
+// Counts one sent apply (discovery call) form as a lead in GA4.
+// Only the service picked is sent, never the person's name, email or answers.
+export function trackApplySent(service: string) {
+  if (!GA_MEASUREMENT_ID || typeof window === 'undefined') return;
+  sendGAEvent('event', 'generate_lead', { form_name: 'apply', service: service || 'unknown' });
+}
