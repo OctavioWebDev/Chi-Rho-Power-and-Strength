@@ -10,7 +10,7 @@ const article: ScheduledArticle = {
   publishAt: "2026-12-27T06:00:00-05:00",
   body: `<div style="position:relative;width:100%;max-width:360px;aspect-ratio:9/16;margin:0 auto 1.5rem"><iframe src="https://www.youtube-nocookie.com/embed/1-3CGb4kOhY" title="Every man 40 and under should have this as their baseline squat" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
-Out of the four lifts I coach, the squat, bench press, overhead press, and deadlift, one number matters most: your squat.
+Out of the four lifts I coach, the squat, bench press, overhead press, and [deadlift](/blog/deadlift-goal-for-beginners), one number matters most: your squat.
 
 For a 185-pound man, the goal is a 350-pound squat. That's the baseline I want every man 40 and under to have. It sounds like a lot if you're starting with an empty bar. It isn't a fantasy number. Here's why, and how to get there.
 

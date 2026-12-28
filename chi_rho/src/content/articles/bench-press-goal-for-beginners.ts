@@ -12,13 +12,13 @@ const article: ScheduledArticle = {
 
 Most people think this part of the 1,000-pound milestone is easy.
 
-For a 185-pound man, the bench press target is 185, a bodyweight bench. The overhead press target is 100. Next to a 350 squat, those numbers can look small. A hundred pounds overhead doesn't feel like a lot when you're reading it.
+For a 185-pound man, the bench press target is 185, a bodyweight bench. The overhead press target is 100. Next to a [350 squat](/blog/how-much-should-a-man-squat), those numbers can look small. A hundred pounds overhead doesn't feel like a lot when you're reading it.
 
 But here's what most men find out: 5-pound jumps on the bench and the overhead press slow down pretty quickly. These numbers may sound modest, but they still count toward your four-lift total. Don't neglect them because you think they're small.
 
 ## Why the upper body slows down first
 
-The squat and deadlift use the biggest muscles in your body: legs, hips, and back. The bench press and overhead press rely on smaller muscles: chest, shoulders, and triceps. Smaller muscles move smaller weights, so the same 5-pound jump is a bigger share of the load.
+The squat and [deadlift](/blog/deadlift-goal-for-beginners) use the biggest muscles in your body: legs, hips, and back. The bench press and overhead press rely on smaller muscles: chest, shoulders, and triceps. Smaller muscles move smaller weights, so the same 5-pound jump is a bigger share of the load.
 
 Think about it this way. Adding 5 pounds to a 300-pound squat is less than a 2% increase. Adding 5 pounds to an 80-pound overhead press is more than 6%. That's why the press can stall weeks before the squat does.
 
