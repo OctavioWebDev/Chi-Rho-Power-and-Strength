@@ -8,5 +8,6 @@ import a4 from './do-you-need-supplements-to-build-muscle';
 import a5 from './fitness-industry-lies';
 import a6 from './how-much-should-a-man-squat';
 import a7 from './deadlift-goal-for-beginners';
+import a8 from './bench-press-goal-for-beginners';
 
-export const scheduledArticles: ScheduledArticle[] = [a0, a1, a2, a3, a4, a5, a6, a7];
+export const scheduledArticles: ScheduledArticle[] = [a0, a1, a2, a3, a4, a5, a6, a7, a8];
