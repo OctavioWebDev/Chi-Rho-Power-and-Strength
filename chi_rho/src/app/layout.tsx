@@ -3,6 +3,7 @@ import "./globals.css";
 import { Metadata } from 'next';
 import Header from "./components/Header";
 import Footer from "./components/Footer";
+import Analytics from "@/components/Analytics";
 
 const display = Barlow_Condensed({ weight: ['500', '600', '700', '800'], subsets: ['latin'], variable: '--font-display' });
 const body = Barlow({ weight: ['400', '500', '600'], style: ['normal', 'italic'], subsets: ['latin'], variable: '--font-body' });
@@ -58,6 +59,7 @@ export default function RootLayout({
         <Header />
         {children}
         <Footer />
+        <Analytics />
       </body>
     </html>
   );

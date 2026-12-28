@@ -5,6 +5,7 @@ import Script from 'next/script';
 import { useSearchParams } from 'next/navigation';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Sheet } from '@/components/log';
+import { trackApplySent } from '@/config/analytics';
 import {
   EMPTY_FORM, OPTIONS, SERVICES, buildApplyParams, serviceFromParam, validateApply,
   type ApplyForm as Form, type ChoiceField,
@@ -78,6 +79,7 @@ export default function ApplyForm() {
         process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY || ''
       );
       setState('sent');
+      trackApplySent(form.service);
       setForm(EMPTY_FORM);
     } catch {
       setState('failed');

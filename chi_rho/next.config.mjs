@@ -18,11 +18,11 @@ const nextConfig = {
             key: 'Content-Security-Policy',
             value: [
               "default-src 'self'",
-              "script-src 'self' 'unsafe-eval' 'unsafe-inline' https://js.stripe.com https://www.google.com https://www.gstatic.com",
+              "script-src 'self' 'unsafe-eval' 'unsafe-inline' https://js.stripe.com https://www.google.com https://www.gstatic.com https://www.googletagmanager.com",
               "style-src 'self' 'unsafe-inline' https://js.stripe.com https://fonts.googleapis.com",
-              "img-src 'self' data: https://*.stripe.com",
+              "img-src 'self' data: https://*.stripe.com https://*.google-analytics.com https://*.googletagmanager.com",
               "font-src 'self' https://fonts.gstatic.com",
-              "connect-src 'self' https://api.stripe.com https://api.emailjs.com https://www.google.com",
+              "connect-src 'self' https://api.stripe.com https://api.emailjs.com https://www.google.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com",
               "frame-src 'self' https://js.stripe.com https://hooks.stripe.com https://www.youtube-nocookie.com https://www.google.com https://recaptcha.google.com"
             ].join('; ')
           }

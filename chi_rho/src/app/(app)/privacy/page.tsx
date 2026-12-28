@@ -79,7 +79,10 @@ export default function PrivacyPage() {
               <h2>Cookies and Tracking</h2>
               <p>
                 Our website may use cookies and similar tracking technologies to enhance your experience. 
-                You can control cookie settings through your browser preferences.
+                We use Google Analytics to count visits and to see how many people send our coaching application. 
+                Google Analytics uses cookies and does not receive your name, email or application answers. 
+                You can control cookie settings through your browser preferences, or opt out with Google&apos;s{' '}
+                <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">opt-out browser add-on</a>.
               </p>
             </section>
 
