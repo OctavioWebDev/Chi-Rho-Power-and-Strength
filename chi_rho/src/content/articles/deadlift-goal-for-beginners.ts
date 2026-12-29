@@ -12,7 +12,7 @@ const article: ScheduledArticle = {
 
 The deadlift is the simplest strength test there is. A loaded bar sits on the floor. You pick it up. Either it comes up, or it doesn't.
 
-In my coaching, the deadlift is one of four lifts that make up a beginner's strength total, along with the squat, bench press, and overhead press. For a 185-pound man, the targets for the other three are a [350 squat](/blog/how-much-should-a-man-squat), a 185 bench, and a 100-pound overhead press. To reach a 1,000-pound total, there are 365 pounds left for the deadlift.
+In my coaching, the deadlift is one of four lifts that make up a beginner's strength total, along with the squat, bench press, and overhead press. For a 185-pound man, the targets for the other three are a [350 squat](/blog/how-much-should-a-man-squat), [a 185 bench, and a 100-pound overhead press](/blog/bench-press-goal-for-beginners). To reach a 1,000-pound total, there are 365 pounds left for the deadlift.
 
 Here's why the deadlift deserves its own target, and how to chase it without getting hurt.
 
