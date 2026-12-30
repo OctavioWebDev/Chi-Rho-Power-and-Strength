@@ -12,5 +12,6 @@ import a8 from './bench-press-goal-for-beginners';
 import a9 from './1000-lb-club';
 import a10 from './how-to-track-strength-progress';
 import a11 from './20-minute-strength-workout';
+import a12 from './why-squat-heavy';
 
-export const scheduledArticles: ScheduledArticle[] = [a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11];
+export const scheduledArticles: ScheduledArticle[] = [a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12];
