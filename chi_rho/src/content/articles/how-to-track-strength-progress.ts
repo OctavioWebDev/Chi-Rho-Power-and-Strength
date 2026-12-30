@@ -84,7 +84,7 @@ I'm not saying throw out your scale. If you're trying to lose fat or gain weight
 * Write it down every session. Monitoring progress helps you reach goals.
 * Aim for a 1,000-pound total as your first big milestone.
 
-Grab the free [3-Day Training Schedule Template](https://drive.google.com/file/d/1lqUavXFHtIahut3ptxtUecPZqsbkClit/view): the full A/B week with weight jumps for every lift. My book *Shut Up and Lift* is $10 on Amazon. If you want someone to read your log every week, **book a free discovery call or explore coaching options at chirhostrength.com**.
+Grab the free [3-Day Training Schedule Template](https://docs.google.com/forms/d/e/1FAIpQLSeoeTW2AI6Pa1r0k2DKbHQ2Dj2P7WiwjXW4D4kGUWkMTRt8oQ/viewform): the full A/B week with weight jumps for every lift. My book *Shut Up and Lift* is $10 on Amazon. If you want someone to read your log every week, **book a free discovery call or explore coaching options at chirhostrength.com**.
 
 *This article is for general education and is not medical advice. Talk with your doctor before starting a new exercise program, especially if you have a health condition.*
 

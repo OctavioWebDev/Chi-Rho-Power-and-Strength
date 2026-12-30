@@ -75,7 +75,7 @@ Most busy men won't train enough to get there. But the principle applies. Consta
 * Judge your sessions by reps, sets, and weight on the bar.
 * Constant, never-ending soreness is a sign you're doing too much.
 
-Grab the free [Fitness Industry Lie Sheet](https://drive.google.com/file/d/1zx3KQ0nQvRXLykgvvhWj1jjLLO7ecmRy/view): 10 myths debunked. My book *Shut Up and Lift* is $10 on Amazon and shows you how to track the numbers that matter. If you want a coach to read your log and tell you what's working, **book a free discovery call or see coaching options at chirhostrength.com**.
+Grab the free [Fitness Industry Lie Sheet](https://docs.google.com/forms/d/e/1FAIpQLSeoeTW2AI6Pa1r0k2DKbHQ2Dj2P7WiwjXW4D4kGUWkMTRt8oQ/viewform): 10 myths debunked. My book *Shut Up and Lift* is $10 on Amazon and shows you how to track the numbers that matter. If you want a coach to read your log and tell you what's working, **book a free discovery call or see coaching options at chirhostrength.com**.
 
 *This article is for general education and is not medical advice. Talk with your doctor before starting a new exercise program, especially if you have a health condition.*
 

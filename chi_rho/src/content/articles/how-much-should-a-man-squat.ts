@@ -72,7 +72,7 @@ A 350-pound squat isn't about bragging. It's about building a body that can hand
 * Adding 5 pounds a session, three times a week, covers that gap in about four months.
 * Expect stalls, fix the basics, and keep going.
 
-Grab the free [3-Day Training Schedule Template](https://drive.google.com/file/d/1lqUavXFHtIahut3ptxtUecPZqsbkClit/view): the full A/B week with weight jumps for every lift. My book *Shut Up and Lift* is $10 on Amazon and lays out the plan. If you want a coach to set your squat target for your own bodyweight and age, **book a free discovery call or see coaching options at chirhostrength.com**.
+Grab the free [3-Day Training Schedule Template](https://docs.google.com/forms/d/e/1FAIpQLSeoeTW2AI6Pa1r0k2DKbHQ2Dj2P7WiwjXW4D4kGUWkMTRt8oQ/viewform): the full A/B week with weight jumps for every lift. My book *Shut Up and Lift* is $10 on Amazon and lays out the plan. If you want a coach to set your squat target for your own bodyweight and age, **book a free discovery call or see coaching options at chirhostrength.com**.
 
 *This article is for general education and is not medical advice. Talk with your doctor before starting a new exercise program, especially if you have a health condition.*
 

@@ -83,7 +83,7 @@ If that sounds familiar, cutting back is not weakness. It's good coaching.
 * Start with the minimum effective dose and add only when progress stops.
 * Pick a schedule you can keep during your busiest month, not your easiest one.
 
-Grab the free [3-Day Training Schedule Template](https://drive.google.com/file/d/1lqUavXFHtIahut3ptxtUecPZqsbkClit/view): the full A/B week with weight jumps for every lift. My book *Shut Up and Lift* lays out a simple three-day plan, and it's $10 on Amazon. If you want a coach to fit your training around your work and family, **book a free discovery call or see coaching options at chirhostrength.com**.
+Grab the free [3-Day Training Schedule Template](https://docs.google.com/forms/d/e/1FAIpQLSeoeTW2AI6Pa1r0k2DKbHQ2Dj2P7WiwjXW4D4kGUWkMTRt8oQ/viewform): the full A/B week with weight jumps for every lift. My book *Shut Up and Lift* lays out a simple three-day plan, and it's $10 on Amazon. If you want a coach to fit your training around your work and family, **book a free discovery call or see coaching options at chirhostrength.com**.
 
 *This article is for general education and is not medical advice. Talk with your doctor before starting a new exercise program, especially if you have a health condition.*
 

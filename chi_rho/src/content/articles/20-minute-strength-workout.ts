@@ -81,7 +81,7 @@ Twenty minutes of honest work, three times a week, is time well spent. It keeps 
 * Rotate the squat, bench press, deadlift and overhead press across the week.
 * No phone, no chatting, and stop when the timer stops.
 
-What's your go-to lift when you've only got 20 minutes? Grab the free [Morning Lifter's Quick-Start Guide](https://drive.google.com/file/d/13QrdjRzS4wmOAKdDGgM3YNoqcMvIMuuE/view): how to train before the day takes over, from the night before to the warm-up. If you want a full program built around short sessions, my book *Shut Up and Lift* keeps things this simple. And if you want a coach to plan your week around your schedule, **book a free discovery call or see coaching options at chirhostrength.com**.
+What's your go-to lift when you've only got 20 minutes? Grab the free [Morning Lifter's Quick-Start Guide](https://docs.google.com/forms/d/e/1FAIpQLSeoeTW2AI6Pa1r0k2DKbHQ2Dj2P7WiwjXW4D4kGUWkMTRt8oQ/viewform): how to train before the day takes over, from the night before to the warm-up. If you want a full program built around short sessions, my book *Shut Up and Lift* keeps things this simple. And if you want a coach to plan your week around your schedule, **book a free discovery call or see coaching options at chirhostrength.com**.
 
 *This article is for general education and is not medical advice. Talk with your doctor before starting a new exercise program, especially if you have a health condition.*
 

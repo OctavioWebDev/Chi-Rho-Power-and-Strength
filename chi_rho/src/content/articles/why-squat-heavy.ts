@@ -72,7 +72,7 @@ Heavy is relative. For a beginner, heavy means a weight that's challenging for t
 * Include some harder, higher-rep sets as you get stronger to build work capacity.
 * Keep squatting as you age. Adjust the load, not the habit.
 
-Want to know where to fit squats in your week? Grab the free [3-Day Training Schedule Template](https://drive.google.com/file/d/1lqUavXFHtIahut3ptxtUecPZqsbkClit/view). If you want a simple program built around the squat, my book *Shut Up and Lift* lays it out. If you want a coach to check your squat and build your plan, **book a free discovery call or see coaching options at chirhostrength.com**.
+Want to know where to fit squats in your week? Grab the free [3-Day Training Schedule Template](https://docs.google.com/forms/d/e/1FAIpQLSeoeTW2AI6Pa1r0k2DKbHQ2Dj2P7WiwjXW4D4kGUWkMTRt8oQ/viewform). If you want a simple program built around the squat, my book *Shut Up and Lift* lays it out. If you want a coach to check your squat and build your plan, **book a free discovery call or see coaching options at chirhostrength.com**.
 
 *This article is for general education and is not medical advice. Talk with your doctor before starting a new exercise program, especially if you have joint pain, low bone density, or another health condition.*
 

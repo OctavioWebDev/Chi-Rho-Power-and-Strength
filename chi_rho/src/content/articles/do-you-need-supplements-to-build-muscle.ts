@@ -78,7 +78,7 @@ Isaiah asks a question that fits here: "Why do you spend money for what is not b
 * Skip fat burners, test boosters, and proprietary blends.
 * Spend on training and food before powders and pills.
 
-Grab the free [Fitness Industry Lie Sheet](https://drive.google.com/file/d/1zx3KQ0nQvRXLykgvvhWj1jjLLO7ecmRy/view): 10 myths debunked. My book *Shut Up and Lift* is $10 on Amazon. And if you'd rather spend your supplement budget on someone who can tell you what to do next, **book a free discovery call or see coaching options at chirhostrength.com**.
+Grab the free [Fitness Industry Lie Sheet](https://docs.google.com/forms/d/e/1FAIpQLSeoeTW2AI6Pa1r0k2DKbHQ2Dj2P7WiwjXW4D4kGUWkMTRt8oQ/viewform): 10 myths debunked. My book *Shut Up and Lift* is $10 on Amazon. And if you'd rather spend your supplement budget on someone who can tell you what to do next, **book a free discovery call or see coaching options at chirhostrength.com**.
 
 *This article is for general education and is not medical advice. Talk with your doctor before starting a new exercise program, especially if you have a health condition.*
 

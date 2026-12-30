@@ -79,7 +79,7 @@ For a father, it also means being able to carry a sleeping kid up the stairs, mo
 * Small jumps on all four lifts, three days a week, compound faster than you'd expect.
 * Expect the pace to slow, and keep going anyway.
 
-Grab the free [3-Day Training Schedule Template](https://drive.google.com/file/d/1lqUavXFHtIahut3ptxtUecPZqsbkClit/view): the full A/B week with weight jumps for every lift. My book *Shut Up and Lift* is $10 on Amazon and lays out the plan. If you want a coach to set your targets and track your total with you, **book a free discovery call or see coaching options at chirhostrength.com**.
+Grab the free [3-Day Training Schedule Template](https://docs.google.com/forms/d/e/1FAIpQLSeoeTW2AI6Pa1r0k2DKbHQ2Dj2P7WiwjXW4D4kGUWkMTRt8oQ/viewform): the full A/B week with weight jumps for every lift. My book *Shut Up and Lift* is $10 on Amazon and lays out the plan. If you want a coach to set your targets and track your total with you, **book a free discovery call or see coaching options at chirhostrength.com**.
 
 *This article is for general education and is not medical advice. Talk with your doctor before starting a new exercise program, especially if you have a health condition.*
 

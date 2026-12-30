@@ -82,7 +82,7 @@ Notice what's missing: hours of punishing cardio. You don't need it.
 * Smaller guys may need to cut cardio and eat more.
 * Do cardio for your health and your goals, not out of guilt.
 
-Grab the free [Fitness Industry Lie Sheet](https://drive.google.com/file/d/1zx3KQ0nQvRXLykgvvhWj1jjLLO7ecmRy/view): 10 myths debunked. My book, *Shut Up and Lift,* covers the eating side as simply as the lifting side, and it's $10 on Amazon. If you want a coach to set up your training and food around your goals, **book a free discovery call or see coaching options at chirhostrength.com**.
+Grab the free [Fitness Industry Lie Sheet](https://docs.google.com/forms/d/e/1FAIpQLSeoeTW2AI6Pa1r0k2DKbHQ2Dj2P7WiwjXW4D4kGUWkMTRt8oQ/viewform): 10 myths debunked. My book, *Shut Up and Lift,* covers the eating side as simply as the lifting side, and it's $10 on Amazon. If you want a coach to set up your training and food around your goals, **book a free discovery call or see coaching options at chirhostrength.com**.
 
 *This article is for general education and is not medical advice. Talk with your doctor before starting a new exercise program, especially if you have a health condition.*
 

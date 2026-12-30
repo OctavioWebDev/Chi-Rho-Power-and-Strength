@@ -71,7 +71,7 @@ Tracking your deadlift as part of a four-lift total keeps you honest. You can lo
 * Learn the setup, start light, and progress steadily.
 * If you have back pain now, get checked first.
 
-Grab the free guide [How to Deadlift Without Wrecking Your Back](https://drive.google.com/file/d/1FS8yZIYb6IT0w2kCUObaQ-J9Ww_oTTih/view): the setup, cue by cue, and the red flags that tell you to stop. My book *Shut Up and Lift* is $10 on Amazon. If you want a coach to check your deadlift form and set your target, **book a free discovery call or see coaching options at chirhostrength.com**.
+Grab the free guide [How to Deadlift Without Wrecking Your Back](https://docs.google.com/forms/d/e/1FAIpQLSeoeTW2AI6Pa1r0k2DKbHQ2Dj2P7WiwjXW4D4kGUWkMTRt8oQ/viewform): the setup, cue by cue, and the red flags that tell you to stop. My book *Shut Up and Lift* is $10 on Amazon. If you want a coach to check your deadlift form and set your target, **book a free discovery call or see coaching options at chirhostrength.com**.
 
 *This article is for general education and is not medical advice. Talk with your doctor before starting a new exercise program, especially if you have a health condition.*
 

@@ -78,7 +78,7 @@ If that's you, there's no shame in it. The industry designed that trap on purpos
 * Use variety on purpose, in small doses.
 * Measure success one way: is the weight on the bar going up?
 
-Grab the free [Fitness Industry Lie Sheet](https://drive.google.com/file/d/1zx3KQ0nQvRXLykgvvhWj1jjLLO7ecmRy/view): 10 myths debunked. If you want a simple program you can run for months, my book *Shut Up and Lift* is $10 on Amazon. And if you want a coach to keep you on one plan long enough for it to work, **book a free discovery call or see coaching options at chirhostrength.com**.
+Grab the free [Fitness Industry Lie Sheet](https://docs.google.com/forms/d/e/1FAIpQLSeoeTW2AI6Pa1r0k2DKbHQ2Dj2P7WiwjXW4D4kGUWkMTRt8oQ/viewform): 10 myths debunked. If you want a simple program you can run for months, my book *Shut Up and Lift* is $10 on Amazon. And if you want a coach to keep you on one plan long enough for it to work, **book a free discovery call or see coaching options at chirhostrength.com**.
 
 *This article is for general education and is not medical advice. Talk with your doctor before starting a new exercise program, especially if you have a health condition.*
 

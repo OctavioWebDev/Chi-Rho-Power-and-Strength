@@ -74,7 +74,7 @@ Give the presses the same respect you give the squat. Track them, progress them,
 * Press in every session, alternating bench and overhead press.
 * Don't neglect them. They count toward your total.
 
-Grab the free [Rep & Set Decision Guide](https://drive.google.com/file/d/1gvQsgIk2UZrmzIoiu7i3QGMGS5WVgBB_/view): why 3×5 works for beginners, and the logic behind every set and rep choice. My book *Shut Up and Lift* is $10 on Amazon. If you want a coach to work out why your press is stuck, **book a free discovery call or see coaching options at chirhostrength.com**.
+Grab the free [Rep & Set Decision Guide](https://docs.google.com/forms/d/e/1FAIpQLSeoeTW2AI6Pa1r0k2DKbHQ2Dj2P7WiwjXW4D4kGUWkMTRt8oQ/viewform): why 3×5 works for beginners, and the logic behind every set and rep choice. My book *Shut Up and Lift* is $10 on Amazon. If you want a coach to work out why your press is stuck, **book a free discovery call or see coaching options at chirhostrength.com**.
 
 *This article is for general education and is not medical advice. Talk with your doctor before starting a new exercise program, especially if you have a health condition.*
 
